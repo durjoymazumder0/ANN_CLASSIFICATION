@@ -1,0 +1,5 @@
+streamlit>=1.52,<2
+tensorflow>=2.21,<3
+scikit-learn>=1.8,<2
+pandas>=2.3,<3
+numpy>=2.2,<3
